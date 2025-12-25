@@ -4,6 +4,10 @@
     <label>Password:</label><br>
     <input type="password" name="password"><br>
     <input type="submit" value="Login">
+
+    <label>Radius:</label><br>
+    <input type="text" name="radius"><br>
+    <input type="submit" value="Calculate">
 </form>
 
 
@@ -12,6 +16,15 @@ if ($_SERVER["REQUEST_METHOD"]=="POST"){
     $username = $_POST['username'];
     $password = $_POST['password'];
     echo "Username: {$username}<br>";
+
+    $radis = $_POST['radius'];
+    $circumference=round(2*pi()*$radius, 2);
+    $area = round(pi()*pow($radius, 2), 2);
+    $volume = round((4/3)*pi()*pow($radius, 3), 2);
+    echo "Circumference: {$circymference} cm<br>";
+    echo "Area: {$area} cm^2<br>";
+    echo "Volume: {$volume} cm^3<br>";
+    
 }
 
 $number = -2.84;
