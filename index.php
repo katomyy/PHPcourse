@@ -8,11 +8,19 @@
     <label>Radius:</label><br>
     <input type="text" name="radius"><br>
     <input type="submit" value="Calculate">
+
+    <label>Enter a number to count up to:</label><br>
+    <input type="text" name="counter"><br>
+    <input type="submit" value="Start">
 </form>
 
 
 <?php
 if ($_SERVER["REQUEST_METHOD"]=="POST"){
+    $counter = $_POST['counter'];
+    for ($i = 1; $1 <=$counter; $i++){
+        echo $i . "<br>";
+    }
     $username = $_POST['username'];
     $password = $_POST['password'];
     echo "Username: {$username}<br>";
@@ -64,6 +72,8 @@ switch ($grade){
     default:
     echo "{$grade} is not a valid grade.";
 }
+
+
 
 $number = -2.84;
 echo abs($number); //2.84
