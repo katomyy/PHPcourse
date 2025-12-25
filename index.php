@@ -171,7 +171,10 @@ switch ($grade){
     echo "{$grade} is not a valid grade.";
 }
 
-
+session_start();
+$_SESSION['username']= "SpongeBob";
+echo "Welcome {$_SESSION['username']}";
+session_destroy();
 
 $number = -2.84;
 echo abs($number); //2.84
