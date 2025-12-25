@@ -12,6 +12,10 @@
     <label>Enter a number to count up to:</label><br>
     <input type="text" name="counter"><br>
     <input type="submit" value="Start">
+
+    <label>Enter a country:</label><br>
+    <input type="text" name="country"><br>
+    <input type="submit" value="Submit">
 </form>
 
 
@@ -35,6 +39,19 @@ if ($_SERVER["REQUEST_METHOD"]=="POST"){
     
 }
 
+$capitals = array(
+    "USA" => "Washington D.C.",
+    "Japan" => "Kyoto",
+    "South Korea" => "Seoul",
+    "India" => "New Delhi"
+);
+
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    $country = $_POST['country'];
+    $capital = $capitals [$country] ?? "Capital not found."; 
+    echo "The capital of {$country} is {$capital}.";
+}
+
 $seconds = 0;
 $running = true;
 while ($running) {
@@ -53,6 +70,18 @@ foreach ($foods as $food) {
     echo $food. "<br>";
 }
 echo "Number of foods: " . count($foods);
+
+$capitals = array(
+    "USA" => "Washington D.C.",
+    "Japan" => "Kyoto",
+    "South Korea" => "Seoul",
+    "India" => "New Delhi"
+);
+$capitals["USA"] = "Las Vegas";
+$capitals ["China"] = "Beijing"; 
+foreach ($capitals as $key => $value) { 
+    echo "{$key} = {$value}<br>";
+}
 
 $age = 19;
 if($age >= 18 && $age < 100){
