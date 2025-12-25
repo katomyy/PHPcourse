@@ -196,6 +196,11 @@ echo "Hello {$name}<br>";
 echo "You are {$age} years old<br>";
 ?>
 
+<?php include 'header.html'; ?>
+<h1>Home Page</h1>
+<p>Welcome to the website.</p>
+<?php include 'footer.html'; ?>
+
 <!DOCTYPE html>
 <html>
     <body>
