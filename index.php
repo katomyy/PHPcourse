@@ -48,7 +48,7 @@ $capitals = array(
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $country = $_POST['country'];
-    $capital = $capitals [$country] ?? "Capital not found."; 
+    $capital = $capitals [$country]; 
     echo "The capital of {$country} is {$capital}.";
 }
 
