@@ -21,6 +21,11 @@
     <input type="radio" name="credit_card" value="MasterCard"> MasterCard<br>
     <input type="radio" name="credit_card" value="American Express"> American Express<br>
     <input type="submit" name="confirm" value="Confirm">
+
+    <input type="checkbox" name="foods[]" value="Pizza">Pizza<br>
+    <input type="checkbox" name="foods[]" value="Hamburger">Hamburger<br>
+    <input type="checkbox" name="foods[]" value="Taco" >Taco<br>
+    <input type="submit" name="submit" value="Submit">
 </form>
 
 
@@ -73,6 +78,14 @@ if (isset($_POST['login'])) {
         echo "Username is missing.";
     } else {
         echo "Hello {$username]";
+    }
+}
+
+if (isset($_POST['submit'])) {
+    if (isset($_POST['foods'])) {
+        foreach ($_POST['foods'] as $food) {
+            echo "You like {$food}<br>";
+        }
     }
 }
 
