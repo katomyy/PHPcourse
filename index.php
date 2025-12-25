@@ -126,6 +126,13 @@ foreach ($capitals as $key => $value) {
     echo "{$key} = {$value}<br>";
 }
 
+$username = "Bro Code";
+$username = strtolower(trim($username));
+echo $username;
+$phone = "576-999-7185";
+$phone = str_replace("-", "", $phone);
+echo $phone;
+
 $age = 19;
 if($age >= 18 && $age < 100){
     echo "You may enter the site.";
