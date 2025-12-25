@@ -13,6 +13,14 @@ if ($_SERVER["REQUEST_METHOD"]=="POST"){
     $password = $_POST['password'];
     echo "Username: {$username}<br>";
 }
+
+$number = -2.84;
+echo abs($number); //2.84
+echo round($number); //-3
+echo pow(3, 3); //27
+echo sqrt(36); //6
+echo rand(1, 100);
+
 $x = 10;
 $y = 2;
 $z = $x + $y;
