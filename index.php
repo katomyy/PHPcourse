@@ -27,6 +27,15 @@ if ($_SERVER["REQUEST_METHOD"]=="POST"){
     
 }
 
+$age = 19;
+if($age >= 18 && $age < 100){
+    echo "You may enter the site.";
+} else if ($age >= 100) {
+    echo "You are too old to enter.";
+} else {
+    echo "You must be 18+ to enter.";
+}
+
 $number = -2.84;
 echo abs($number); //2.84
 echo round($number); //-3
