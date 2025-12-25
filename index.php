@@ -98,6 +98,13 @@ if (isset($_POST['confirm'])) {
     }
 }
 
+function happyBirthday($first_name, $age) {
+    echo "Happy birthday dear ($first_name)<br>"; 
+    echo "You are {$age} years old!<br>";
+}
+happyBirthday ("SpongeBob", 30);
+
+
 $foods = array ("apple", "orange", "banana", "coconut");
 $foods[0] = "pineapple";
 array_push($foods, "kiwi");
