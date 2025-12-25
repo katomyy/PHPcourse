@@ -16,6 +16,11 @@
     <label>Enter a country:</label><br>
     <input type="text" name="country"><br>
     <input type="submit" value="Submit">
+
+    <input type="radio" name="credit_card" value="Visa"> Visa<br>
+    <input type="radio" name="credit_card" value="MasterCard"> MasterCard<br>
+    <input type="radio" name="credit_card" value="American Express"> American Express<br>
+    <input type="submit" name="confirm" value="Confirm">
 </form>
 
 
@@ -70,6 +75,16 @@ if (isset($_POST['login'])) {
         echo "Hello {$username]";
     }
 }
+
+if (isset($_POST['confirm'])) {
+    $credit_card = $_POST['credit_card'] ?? null;
+    if ($credit_card != null) {
+        echo "You selected {$credit_card}.";
+    } else {
+        echo "Please make a selection.";
+    }
+}
+
 $foods = array ("apple", "orange", "banana", "coconut");
 $foods[0] = "pineapple";
 array_push($foods, "kiwi");
