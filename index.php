@@ -56,12 +56,20 @@ $seconds = 0;
 $running = true;
 while ($running) {
     $seconds++;
-    echo "Seconds^ {$seconds}<br>";
+    echo "Seconds: {$seconds}<br>";
     if ($seconds >= 10){
         $running = false;
     }
 }
 
+if (isset($_POST['login'])) {
+    $username = $_POST['username'];
+    if (empty($username)) {
+        echo "Username is missing.";
+    } else {
+        echo "Hello {$username]";
+    }
+}
 $foods = array ("apple", "orange", "banana", "coconut");
 $foods[0] = "pineapple";
 array_push($foods, "kiwi");
