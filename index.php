@@ -182,6 +182,14 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST'){
     echo "Form submitted via POST.";
 }
 
+$password = "pizza123";
+$hash = password_hash($password, PASSWORD_DEFAULT);
+if (password_verify($password, $hash)){
+    echo "Password is correct!";
+} else {
+    echo "Incorrect password.";
+}
+
 $number = -2.84;
 echo abs($number); //2.84
 echo round($number); //-3
