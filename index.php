@@ -35,6 +35,16 @@ if ($_SERVER["REQUEST_METHOD"]=="POST"){
     
 }
 
+$seconds = 0;
+$running = true;
+while ($running) {
+    $seconds++;
+    echo "Seconds^ {$seconds}<br>";
+    if ($seconds >= 10){
+        $running = false;
+    }
+}
+
 $age = 19;
 if($age >= 18 && $age < 100){
     echo "You may enter the site.";
